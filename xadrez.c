@@ -30,5 +30,17 @@ int main() {
 
     printf("\n");
 
+        // ==========================
+    // Movimento da RAINHA
+    // ==========================
+    // A Rainha pode andar em qualquer direção. Aqui vamos simular 8 casas
+    // para a esquerda. Vamos usar o do-while para garantir que execute pelo menos uma vez.
+    printf("Movimento da Rainha:\n");
+    int contadorRainha = 1;
+    do {
+        printf("Esquerda\n");
+        contadorRainha++;
+    } while (contadorRainha <= casasRainha);
+    
     return 0;
 }
