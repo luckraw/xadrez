@@ -16,5 +16,19 @@ int main() {
 
     printf("\n"); // pular uma linha só para organizar a saída
 
+        // ==========================
+    // Movimento do BISPO
+    // ==========================
+    // O Bispo anda na diagonal. Vamos simular ele indo 5 casas
+    // na diagonal "Cima Direita". Ou seja: sobe e vai para direita ao mesmo tempo.
+    printf("Movimento do Bispo:\n");
+    int contadorBispo = 1;
+    while (contadorBispo <= casasBispo) {
+        printf("Cima Direita\n");
+        contadorBispo++; // não esquecer de incrementar, senão fica loop infinito
+    }
+
+    printf("\n");
+
     return 0;
 }
